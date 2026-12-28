@@ -1,0 +1,17 @@
+{
+ "name": "unsb_dec_da",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, NMI above random assignment + 0.05",
+ "metric": "NMI",
+ "value": 0.5876,
+ "chance": 0.0273,
+ "first10_loss": 0.18387,
+ "last10_loss": 0.11212,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:38",
+ "notes": "DEC-DA (Guo et al. 2018): DEC with data augmentation - autoencoder pretrained on augmented crops, clustering KL loss on augmented views with targets from the clean crops. Workshop: the convolutional autoencoder of DCEC (paper: MLP and conv variants); ACC 0.478, 36 clusters used; seed 777"
+}
